@@ -1,4 +1,4 @@
-
+import Navbar from "./components/Navbar";
 const properties = [
   {
     id: 1,
